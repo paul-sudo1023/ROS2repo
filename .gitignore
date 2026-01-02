@@ -1,0 +1,20 @@
+# ROS2 / colcon
+build/
+install/
+log/
+
+# bag files
+*.db3
+*.bag
+*.mcap
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Linux
+*.swp
+.DS_Store
